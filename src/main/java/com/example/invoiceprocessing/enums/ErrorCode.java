@@ -1,0 +1,15 @@
+package com.example.invoiceprocessing.enums;
+
+public enum ErrorCode {
+    INVALID_REQUEST,
+    TRANSACTIONS_NOT_FOUND,
+
+    INVOICE_GENERATION_ALREADY_IN_PROGRESS,
+    INVOICE_GENERATION_FAILED,
+
+    DB_READ_ERROR,
+    DB_UPDATE_ERROR,
+    EXTERNAL_API_ERROR,
+
+    INTERNAL_SERVER_ERROR
+}
